@@ -6,25 +6,90 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "scheme": "logitrack",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1E3A5F"
+    },
+    "notification": {
+      "icon": "./assets/icon.png",
+      "color": "#F97316",
+      "androidMode": "default",
+      "androidCollapsedTitle": "LogiTrack"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.logitrack.app",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "location",
+          "fetch",
+          "remote-notification"
+        ],
+        "NSLocationWhenInUseUsageDescription": "LogiTrack uses your location to show routes and live delivery tracking.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "LogiTrack uses your location in the background so buyers can track deliveries.",
+        "NSLocationAlwaysUsageDescription": "LogiTrack uses your location in the background so buyers can track deliveries.",
+        "NSCameraUsageDescription": "LogiTrack needs camera access to scan QR codes at pickup and delivery.",
+        "NSMicrophoneUsageDescription": "Allow microphone access when recording video (optional)."
+      }
     },
     "android": {
+      "package": "com.logitrack.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1E3A5F"
       },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "CAMERA",
+        "POST_NOTIFICATIONS",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": ""
+        }
+      }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow LogiTrack to use your location for routes and tracking.",
+          "locationAlwaysPermission": "Allow LogiTrack to use your location in the background for live tracking.",
+          "locationWhenInUsePermission": "Allow LogiTrack to use your location while using the app.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#F97316",
+          "defaultChannel": "default",
+          "sounds": [],
+          "enableBackgroundRemoteNotifications": true
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow LogiTrack to access your camera for QR scanning."
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {}
   }
 }

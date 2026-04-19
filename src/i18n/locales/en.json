@@ -1,0 +1,117 @@
+{
+  "app": { "name": "LogiTrack", "tagline": "Uzbekistan logistics marketplace" },
+  "onboarding": {
+    "slide1": "Ship cargo across Uzbekistan with trusted drivers.",
+    "slide2": "Track deliveries live on the map.",
+    "slide3": "Chat, notify, and grow your business.",
+    "next": "Next",
+    "start": "Get started"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "terms": "I accept the Terms & Conditions",
+    "roleSupplier": "Supplier",
+    "roleBuyer": "Buyer",
+    "roleDriver": "Driver"
+  },
+  "supplier": {
+    "home": "Home",
+    "greeting": "Hello, {{name}}",
+    "activeListings": "Active listings",
+    "totalOrders": "Total orders",
+    "revenue": "Revenue",
+    "recentOrders": "Recent orders",
+    "createCargo": "Create cargo",
+    "myListings": "My listings",
+    "orderRequests": "Order requests",
+    "publish": "Publish cargo",
+    "cargoTitle": "Title",
+    "weight": "Weight (kg)",
+    "price": "Price (UZS)",
+    "description": "Description",
+    "from": "From",
+    "to": "To",
+    "cargoType": "Cargo type"
+  },
+  "buyer": {
+    "marketplace": "Marketplace",
+    "myOrders": "My orders",
+    "tracking": "Tracking",
+    "placeOrder": "Place order",
+    "confirm": "Confirm",
+    "cargoDetail": "Cargo details"
+  },
+  "driver": {
+    "home": "Home",
+    "available": "Available orders",
+    "active": "Active delivery",
+    "history": "History",
+    "startDelivery": "Start delivery",
+    "browseOrders": "Browse orders",
+    "accept": "Accept",
+    "complete": "Complete delivery",
+    "stop": "Stop"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "liveMap": "Live map",
+    "orders": "Orders",
+    "approve": "Approve",
+    "suspend": "Suspend",
+    "drivers": "Drivers"
+  },
+  "chat": {
+    "title": "Chats",
+    "send": "Send",
+    "placeholder": "Message"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAll": "Mark all read",
+    "empty": "No notifications yet"
+  },
+  "profile": {
+    "title": "Profile",
+    "language": "Language",
+    "account": "Account info",
+    "push": "Push notifications",
+    "logout": "Logout",
+    "orders": "Completed orders",
+    "rating": "Rating"
+  },
+  "tabs": {
+    "home": "Home",
+    "listings": "Listings",
+    "orders": "Orders",
+    "chat": "Chat",
+    "profile": "Profile",
+    "marketplace": "Marketplace",
+    "myOrders": "My orders",
+    "tracking": "Tracking",
+    "available": "Available",
+    "delivery": "Delivery",
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "liveMap": "Live",
+    "adminOrders": "Orders"
+  },
+  "common": {
+    "search": "Search",
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "accept": "Accept",
+    "reject": "Reject",
+    "track": "Track",
+    "chat": "Chat"
+  }
+}

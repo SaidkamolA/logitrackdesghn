@@ -1,0 +1,117 @@
+{
+  "app": { "name": "LogiTrack", "tagline": "Логистический маркетплейс Узбекистана" },
+  "onboarding": {
+    "slide1": "Перевозите грузы по Узбекистану с проверенными водителями.",
+    "slide2": "Отслеживайте доставку на карте в реальном времени.",
+    "slide3": "Чат, уведомления и рост бизнеса.",
+    "next": "Далее",
+    "start": "Начать"
+  },
+  "auth": {
+    "login": "Вход",
+    "register": "Регистрация",
+    "email": "Email",
+    "password": "Пароль",
+    "fullName": "Полное имя",
+    "phone": "Телефон",
+    "terms": "Я принимаю условия использования",
+    "roleSupplier": "Поставщик",
+    "roleBuyer": "Покупатель",
+    "roleDriver": "Водитель"
+  },
+  "supplier": {
+    "home": "Главная",
+    "greeting": "Привет, {{name}}",
+    "activeListings": "Активные объявления",
+    "totalOrders": "Всего заказов",
+    "revenue": "Выручка",
+    "recentOrders": "Недавние заказы",
+    "createCargo": "Создать груз",
+    "myListings": "Мои объявления",
+    "orderRequests": "Запросы",
+    "publish": "Опубликовать",
+    "cargoTitle": "Название",
+    "weight": "Вес (кг)",
+    "price": "Цена (UZS)",
+    "description": "Описание",
+    "from": "Откуда",
+    "to": "Куда",
+    "cargoType": "Тип груза"
+  },
+  "buyer": {
+    "marketplace": "Маркетплейс",
+    "myOrders": "Мои заказы",
+    "tracking": "Отслеживание",
+    "placeOrder": "Заказать",
+    "confirm": "Подтвердить",
+    "cargoDetail": "Детали груза"
+  },
+  "driver": {
+    "home": "Главная",
+    "available": "Доступные заказы",
+    "active": "Активная доставка",
+    "history": "История",
+    "startDelivery": "Начать доставку",
+    "browseOrders": "Смотреть заказы",
+    "accept": "Принять",
+    "complete": "Завершить",
+    "stop": "Остановить"
+  },
+  "admin": {
+    "dashboard": "Панель",
+    "users": "Пользователи",
+    "liveMap": "Карта",
+    "orders": "Заказы",
+    "approve": "Одобрить",
+    "suspend": "Блокировать",
+    "drivers": "Водители"
+  },
+  "chat": {
+    "title": "Чаты",
+    "send": "Отправить",
+    "placeholder": "Сообщение"
+  },
+  "notifications": {
+    "title": "Уведомления",
+    "markAll": "Прочитать все",
+    "empty": "Пока нет уведомлений"
+  },
+  "profile": {
+    "title": "Профиль",
+    "language": "Язык",
+    "account": "Аккаунт",
+    "push": "Push-уведомления",
+    "logout": "Выход",
+    "orders": "Завершённые заказы",
+    "rating": "Рейтинг"
+  },
+  "tabs": {
+    "home": "Главная",
+    "listings": "Объявления",
+    "orders": "Заказы",
+    "chat": "Чат",
+    "profile": "Профиль",
+    "marketplace": "Маркет",
+    "myOrders": "Заказы",
+    "tracking": "Трекинг",
+    "available": "Доступно",
+    "delivery": "Доставка",
+    "dashboard": "Панель",
+    "users": "Пользователи",
+    "liveMap": "Карта",
+    "adminOrders": "Заказы"
+  },
+  "common": {
+    "search": "Поиск",
+    "loading": "Загрузка…",
+    "error": "Произошла ошибка",
+    "retry": "Повторить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "accept": "Принять",
+    "reject": "Отклонить",
+    "track": "Трек",
+    "chat": "Чат"
+  }
+}

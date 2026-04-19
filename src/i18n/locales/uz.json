@@ -1,0 +1,117 @@
+{
+  "app": { "name": "LogiTrack", "tagline": "O'zbekiston logistika bozori" },
+  "onboarding": {
+    "slide1": "Yukni butun O'zbekiston bo'ylab ishonchli haydovchilar bilan tashlang.",
+    "slide2": "Yetkazib berishni xaritada jonli kuzating.",
+    "slide3": "Chat, bildirishnomalar va biznesingizni rivojlantiring.",
+    "next": "Keyingi",
+    "start": "Boshlash"
+  },
+  "auth": {
+    "login": "Kirish",
+    "register": "Ro'yxatdan o'tish",
+    "email": "Email",
+    "password": "Parol",
+    "fullName": "To'liq ism",
+    "phone": "Telefon",
+    "terms": "Men Foydalanish shartlarini qabul qilaman",
+    "roleSupplier": "Yetkazib beruvchi",
+    "roleBuyer": "Xaridor",
+    "roleDriver": "Haydovchi"
+  },
+  "supplier": {
+    "home": "Bosh sahifa",
+    "greeting": "Salom, {{name}}",
+    "activeListings": "Faol e'lonlar",
+    "totalOrders": "Buyurtmalar",
+    "revenue": "Daromad",
+    "recentOrders": "So'nggi buyurtmalar",
+    "createCargo": "Yuk yaratish",
+    "myListings": "Mening e'lonlarim",
+    "orderRequests": "So'rovlar",
+    "publish": "E'lon qilish",
+    "cargoTitle": "Sarlavha",
+    "weight": "Og'irlik (kg)",
+    "price": "Narx (so'm)",
+    "description": "Tavsif",
+    "from": "Qayerdan",
+    "to": "Qayerga",
+    "cargoType": "Yuk turi"
+  },
+  "buyer": {
+    "marketplace": "Bozor",
+    "myOrders": "Mening buyurtmalarim",
+    "tracking": "Kuzatuv",
+    "placeOrder": "Buyurtma berish",
+    "confirm": "Tasdiqlash",
+    "cargoDetail": "Yuk tafsilotlari"
+  },
+  "driver": {
+    "home": "Bosh sahifa",
+    "available": "Mavjud buyurtmalar",
+    "active": "Faol yetkazish",
+    "history": "Tarix",
+    "startDelivery": "Yetkazishni boshlash",
+    "browseOrders": "Buyurtmalarni ko'rish",
+    "accept": "Qabul qilish",
+    "complete": "Yetkazildi",
+    "stop": "To'xtatish"
+  },
+  "admin": {
+    "dashboard": "Boshqaruv",
+    "users": "Foydalanuvchilar",
+    "liveMap": "Jonli xarita",
+    "orders": "Buyurtmalar",
+    "approve": "Tasdiqlash",
+    "suspend": "Bloklash",
+    "drivers": "Haydovchilar"
+  },
+  "chat": {
+    "title": "Chatlar",
+    "send": "Yuborish",
+    "placeholder": "Xabar"
+  },
+  "notifications": {
+    "title": "Bildirishnomalar",
+    "markAll": "Hammasini o'qilgan",
+    "empty": "Bildirishnomalar yo'q"
+  },
+  "profile": {
+    "title": "Profil",
+    "language": "Til",
+    "account": "Hisob ma'lumotlari",
+    "push": "Push bildirishnomalar",
+    "logout": "Chiqish",
+    "orders": "Tugatilgan buyurtmalar",
+    "rating": "Reyting"
+  },
+  "tabs": {
+    "home": "Bosh",
+    "listings": "E'lonlar",
+    "orders": "Buyurtmalar",
+    "chat": "Chat",
+    "profile": "Profil",
+    "marketplace": "Bozor",
+    "myOrders": "Buyurtmalarim",
+    "tracking": "Kuzatuv",
+    "available": "Mavjud",
+    "delivery": "Yetkazish",
+    "dashboard": "Panel",
+    "users": "Foydalanuvchilar",
+    "liveMap": "Xarita",
+    "adminOrders": "Buyurtmalar"
+  },
+  "common": {
+    "search": "Qidiruv",
+    "loading": "Yuklanmoqda…",
+    "error": "Xatolik yuz berdi",
+    "retry": "Qayta urinish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "accept": "Qabul",
+    "reject": "Rad etish",
+    "track": "Kuzatish",
+    "chat": "Chat"
+  }
+}
